@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build / cache
+frontend/build/
+frontend/.cache/
+.DS_Store
+
+# Uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Logs / env
+*.log
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
